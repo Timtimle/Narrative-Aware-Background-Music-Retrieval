@@ -25,4 +25,10 @@ Research on narrative-aware music retrieval for contextually and emotionally app
 
 **Status:** Preliminary research
 
-**Target Venue:** [Transactions of the International Society for Music Information Retrieval (TISMIR)](https://transactions.ismir.net/)
+**Research Type:** Independent research (planned single-author paper)
+
+**Target Journal:** [Transactions of the International Society for Music Information Retrieval (TISMIR)](https://transactions.ismir.net/)
+
+**Alternative Journal:** [International Journal of Multimedia Information Retrieval (IJMIR)](https://link.springer.com/journal/13735)
+
+**Target Year:** 2027
