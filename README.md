@@ -25,4 +25,4 @@ Research on narrative-aware music retrieval for contextually and emotionally app
 
 **Status:** Preliminary research
 
-**Target Venue:** To be determined.
+**Target Venue:** [Transactions of the International Society for Music Information Retrieval (TISMIR)](https://transactions.ismir.net/)
