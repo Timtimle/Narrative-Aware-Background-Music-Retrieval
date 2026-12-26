@@ -1,26 +1,28 @@
-# Adaptive Embodied Intelligence
+# Narrative-Aware Background Music Retrieval
 
-Research on adaptive multimodal perception, learning, and human-robot interaction in embodied AI systems.
+Research on narrative-aware music retrieval for contextually and emotionally appropriate background music across visual novels, anime, manga, games, and other narrative media.
 
 ## Research Focus
 
-- Adaptive Multimodal Perception
-- Human-Robot Interaction
-- Continual and Few-Shot Learning
-- Resource-Efficient Edge Intelligence
+- Music Information Retrieval (MIR)
+- Cross-Modal Retrieval and Multimodal Learning
+- Narrative Context Understanding
+- Music Emotion Recognition
+- Temporal Modeling of Narrative and Emotional Dynamics
 
 ## Research Status
 
 - [ ] Literature Review
-- [ ] Research Methodology
+- [ ] Research Gap and Problem Formulation
+- [ ] Dataset Selection and Evaluation Design
 - [ ] Baseline Implementation
 - [ ] Proposed Method
 - [ ] Experimental Evaluation
 - [ ] Manuscript Preparation
-- [ ] Journal Submission
+- [ ] Paper Submission
 
 ## Publication
 
 **Status:** Preliminary research
 
-**Target:** Peer-reviewed journal submission in 2027.
+**Target Venue:** To be determined.
