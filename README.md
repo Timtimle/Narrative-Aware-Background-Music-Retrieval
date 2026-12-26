@@ -27,6 +27,6 @@ Research on narrative-aware music retrieval for contextually and emotionally app
 
 **Research Type:** Independent research (planned single-author paper)
 
-**Planned Submission:** [International Journal of Multimedia Information Retrieval (IJMIR)](https://link.springer.com/journal/13735)
+**Planned Submission:** [SN Computer Science (Springer Nature)](https://link.springer.com/journal/42979)
 
 **Target Year:** 2027
